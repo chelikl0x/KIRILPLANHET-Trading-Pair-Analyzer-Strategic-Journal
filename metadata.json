@@ -1,0 +1,6 @@
+{
+  "name": "KIRILPLANHET",
+  "description": "An interactive real-time multi-asset analyzer for currency pairs (EUR/USD, GBP/USD) and crypto (BTC/USD). Integrates TradingView widgets, live Binance data, real-time news sentiment via Gemini, actionable trading strategies, trade setups, and a simulated trading journal with win-rate analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
